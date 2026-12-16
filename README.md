@@ -35,3 +35,14 @@ Discovery feeds teaching, teaching feeds digitization, and digitization feeds wh
 
 - Email: james@truhumanopintel.org
 - Phone: (629) 312-9251
+
+## Resources
+
+- Lexicon: https://truhumanopintel.org/lexicon
+- About: https://truhumanopintel.org/about
+- Sovereignty Audit: https://truhumanopintel.org/sovereignty-audit
+- Identity Literacy: https://truhumanopintel.org/identity-literacy
+
+
+
+
