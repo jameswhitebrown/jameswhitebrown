@@ -48,3 +48,9 @@ Discovery feeds teaching, teaching feeds digitization, and digitization feeds wh
 
 
 
+
+- Campaign: https://truhumanopintel.org/identity-literacy-campaign
+- - Impact: https://truhumanopintel.org/impact
+  - - Newsletter: https://truhumanopintel.org/newsletter
+    - - LinkedIn: https://www.linkedin.com/in/jaywhitebrown/
+      - 
